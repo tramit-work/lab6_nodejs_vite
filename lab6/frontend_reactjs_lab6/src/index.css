@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  background-color: #f5f5f5;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  transition: all 0.25s ease;
+}
+
+.product-card {
+  transition: all 0.25s ease;
+}
